@@ -177,7 +177,7 @@ The time has come to fly outdoors more with a trip to Poland, and thus bought a 
 
 One thing I haven't mentioned so far is that landings at this time was either just ending the run after a crash, or crashing deliberately into grass near me. That works. Landing is one trick that FPV pilots can't do, right?
 
-<video controls loop muted style="width: 100%;">
+<video controls preload="none" loop muted style="width: 100%;">
   <source src="/vids/fpv/perch.webm" type="video/webm">
   Your browser does not support the video tag.
 </video>
@@ -192,7 +192,7 @@ There I found a place that's without any security ready to scream at you, that i
 
 It was all good until I was showing off and did a flip near the sea, didn't recover on time, hit a rock which bounced my Meteor75 into the sea.
 
-<video controls loop muted style="width: 100%;">
+<video controls preload="none" loop muted style="width: 100%;">
   <source src="/vids/fpv/deathstarcrash.webm" type="video/webm">
   Your browser does not support the video tag.
 </video>
@@ -306,11 +306,11 @@ Slow, methodical flying is a skill, and landing where you want is something what
 
 With more confidence and less crashes I could take the whoops to the city and do some guerilla whooping - flying in the city environment where you could get into trouble, especially if you hit someone.
 
-<video controls loop muted style="width: 100%;">
+<video controls preload="none" loop muted style="width: 100%;">
   <source src="/vids/fpv/guerilla_city.webm" type="video/webm">
   Your browser does not support the video tag.
 </video>
-<video controls loop muted style="width: 100%;">
+<video control preload="none" loop muted style="width: 100%;">
   <source src="/vids/fpv/guerilla_playground.webm" type="video/webm">
   Your browser does not support the video tag.
 </video>
@@ -321,7 +321,7 @@ Some VLOS experience also helps in case a camera or VTX fails after a crash. Or 
 
 There is also skill in antenna placement, and knowing roughly the shape of the output depending on the antenna. Too often I would complain about terrible range when I would be flying sideways to myself, where there is an RF blindspot on the RM Pocket; I should have rotated the antenna sideways. For VTX, you can get a patch antenna that will get the signal from a narrower angle in the front, meaning better gain in that particular direction, but being almost blind in any other place (that's why diversity is important!).
 
-<video controls autoplay loop muted style="width: 100%;">
+<video controls preload="none" autoplay loop muted style="width: 100%;">
   <source src="/vids/fpv/lighthouse_orbit.webm" type="video/webm">
   Your browser does not support the video tag.
 </video>
@@ -348,7 +348,7 @@ There are many things that can be displayed, but IMO these are essential to keep
 
 Over time you'll also find what you're most interested in - freestyle, racing, long range cruising, mountain diving, and you'll adjust your settings and parts to match your tastes. I found that I don't have the talent/money/reflexes for freestyle, but I learned few tricks to make flights more fun. It's kind of like skateboarding, except for your fingers, not your whole body.
 
-<video controls loop muted style="width: 100%;">
+<video controls preload="none" loop muted style="width: 100%;">
   <source src="/vids/fpv/doublepowerloop.webm" type="video/webm">
   Your browser does not support the video tag.
 </video>
@@ -410,7 +410,7 @@ I reinstalled new props and finally went into the air. It was rather windy, but 
 
 I gave it a full throttle punch to check if the ESC can take the full power draw. No problem, and the amperage displayed on the OSD was well below the maximum limit. I do a little flip as well, and do another throttle punch, above the hill.
 
-<video controls loop muted style="width: 100%;">
+<video controls preload="none" loop muted style="width: 100%;">
   <source src="/vids/fpv/cruxmaidencrash.webm" type="video/webm">
   Your browser does not support the video tag.
 </video>
@@ -431,7 +431,7 @@ I flew it few more times and got way more confident than I ever did with the 5".
 
 Sure, not doing any flights in the city, but I took it up Kowloon Peak where it would be pretty windy; one stressful flight later I realized I don't have an SD card in my goggles so it would be very difficult to find it if I crashed without a DVR. Would've flown again if not for that!
 
-<video controls loop muted style="width: 100%;">
+<video controls preload="none" loop muted style="width: 100%;">
   <source src="/vids/fpv/crux_kowloonpeak.webm" type="video/webm">
   Your browser does not support the video tag.
 </video>
@@ -467,14 +467,14 @@ In the end, it is different enough. The lack of prop guards makes for a much mor
 
 Of course, not without problems. Lack of prop guards also means that in crashes, dings, the props might get bent more easily and I do replace them way more often. Screws I had were too short and so one time the motor has detached mid-flight; I couldn't figure out the battery holder for too long (didn't realize there were supports I had to cut and it would fall off); once the prop has had enough abuse and also disengaged from the drone above some trees, but thankfully I found it easily.
 
-<video controls loop muted style="width: 100%;">
+<video controls preload="none" loop muted style="width: 100%;">
   <source src="/vids/fpv/tufpikcrash.webm" type="video/webm">
   Your browser does not support the video tag.
 </video>
 
 So for casual outings I'd just bring them both, have fun with one, try the other; if one breaks I still have a backup. Never enough quads.
 
-<video controls loop muted style="width: 100%;">
+<video controls preload="none" loop muted style="width: 100%;">
   <source src="/vids/fpv/nightstall_tufpik.webm" type="video/webm">
   Your browser does not support the video tag.
 </video>
@@ -485,7 +485,7 @@ In early 2026 BetaFPV releaed an improved version of the Air series - ultralight
 
 With three versions, Freestyle, Racing and Champion, differing in motor strength (and battery life), with some extra weight savings on the Champion, I finally felt confident to fly the strongest version of the 65. Pair it up with the smallest, lightest, 280mAh batteries for minimum weight - loaded up Air65 II Champion is lighter than my Meteor without a battery, and go rip.
 
-<video controls loop muted style="width: 100%;">
+<video controls preload="none" loop muted style="width: 100%;">
   <source src="/vids/fpv/air65iicrip.webm" type="video/webm">
   Your browser does not support the video tag.
 </video>
