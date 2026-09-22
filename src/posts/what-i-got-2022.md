@@ -145,7 +145,7 @@ The build quality is great; the aperture ring has clicks. No weather resistance,
 
 ## TTArtisan 27mm f2.8
 
-I did a review on it [here](/blog/ttartisan-27mm-pancake). 
+I did a review on it [here](/blog/ttartisan-27mm-pancake/). 
 
 Reccommendation comes from your own ethics system.
 

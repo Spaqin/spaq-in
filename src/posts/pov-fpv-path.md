@@ -220,7 +220,7 @@ And extra props. And a new, RHCP antenna for my goggles.
 
 And I flew it the first time. I was not ready. My hands were shaking at the end of it. Absolutely terrifying, but also exhilirating; I got it to 80km/h and I thought that's fast  (later I would reach 160), that monster flying into someone could seriously hurt them, and the props would definitely chop your fingers off if you weren't careful. On another flight I didn't secure a prop nut tight enough, and two meters after take off, it flew to the moon, to be never found again.
 
-I didn't take it with me. I had a [nice break in the middle of nowhere](./2025-Seychelles.md) without any added stress.
+I didn't take it with me. I had a [nice break in the middle of nowhere](/blog/2025-Seychelles/) without any added stress.
 
 # Tools and spare parts
 

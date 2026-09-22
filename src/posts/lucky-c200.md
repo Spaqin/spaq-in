@@ -7,7 +7,7 @@ tags: ["Film", "Review", "Film Photography"]
 
 I started film photography at the end of 2018. I was Lucky, for a moment - film prices were at their lowest - but I did not know that at the time. We still had plenty of choices. We didn't know how good we had it. We didn't know how unlucky we would become.
 
-With cancellations of multiple film stocks (especially from F*ji) and year-on-year price hikes, photos of basketball hoops and gas stations became scarcer. Fujicolor disappeared and became rebranded Kodak; slide film easily doubled in price and I never liked Portra anyway; so I [pivoted into B&W for a bit](./year-without-c41-phoenix-review.md). I got tired of it though, and in recent years luckily there has been some development for the film resurgence. 
+With cancellations of multiple film stocks (especially from F*ji) and year-on-year price hikes, photos of basketball hoops and gas stations became scarcer. Fujicolor disappeared and became rebranded Kodak; slide film easily doubled in price and I never liked Portra anyway; so I [pivoted into B&W for a bit](/blog/year-without-c41-phoenix-review/). I got tired of it though, and in recent years luckily there has been some development for the film resurgence. 
 
 While the mainstream has moved onto CCD cameras (bringing that market to overpriced levels) and FTL (faster-than-light factory-to-landfill) hardware such as Charmera, Fuji X-Half, etc., some have stayed. Pentax released 17 which, while baffling at first on the spec sheet, turned out to be a great product. Adox released Color Mission, which was some old frozen stock, in an innovative kickstarter campaign: you as a customer have been coerced to pay a ransom for developing an actual new emulsion - which hasn't exactly worked out yet either. Harman - Ilford's parent company - has followed suit with Phoenix - a completely new, albeit subpar- pardon, a "full of character" emulsion with dynamic range worse than slide film, at a price luckily not as bad, but still higher than perfectly fine ColorPlus/Gold.
 
@@ -68,7 +68,7 @@ I grabbed a roll, slapped into my trusty Minolta XD and went to town with it. Fi
 
 On 135, the grain is quite reasonable. The pictures I got, mostly snapshits, left me wanting more. So I went on Taobao again.
 
-Not too soon after the initial release, the film was also released in 120. I shot one roll in the [Bronica EC](./one-roll-with-bronica-ec.md), and I took another with me to mainland China, to shoot in my Fuji GS645S. If sharpness of the film was ever in question, it would not be limited by these lenses.
+Not too soon after the initial release, the film was also released in 120. I shot one roll in the [Bronica EC](/blog/one-roll-with-bronica-ec/), and I took another with me to mainland China, to shoot in my Fuji GS645S. If sharpness of the film was ever in question, it would not be limited by these lenses.
 
 <div style="display:flex">
      <div style="flex:1;padding-left">

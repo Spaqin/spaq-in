@@ -11,7 +11,7 @@ A 50% increase. We need to find an alternative.
 
 # I like long lasting, one shot developers now
 
-I used to mix my own D76(d), but I don't have the chemicals. Obvious problem is that a working solution will have its expiry date, and you have to compensate the development time. There's nothing really wrong with that - and D-76 being a classic has a nice look - but I often take long breaks from B&W film now (despite [C-41 being digital with extra steps](./year-without-c41-phoenix-review.md)).
+I used to mix my own D76(d), but I don't have the chemicals. Obvious problem is that a working solution will have its expiry date, and you have to compensate the development time. There's nothing really wrong with that - and D-76 being a classic has a nice look - but I often take long breaks from B&W film now (despite [C-41 being digital with extra steps](/blog/year-without-c41-phoenix-review/)).
 
 One shot also makes me less likely to mix up fixer and developer steps, and I don't have to worry about pouring the solution back either. One important thing - it needs to last long in the concentrated form.
 
@@ -172,6 +172,6 @@ Armed with the knowledge I developed the rolls and got nice, thick but detailed 
 
 # Is it a new favorite?
 
-I've shot some comparisons - or you could say I wasted film on the same images. If you follow [The Void philosophy](./the-void.md), it doesn't really matter as long as the film is developed properly and you can show the world what you wanted to say. If you gave me two images developed with HC-110 and PC-TEA, I wouldn't be able to tell which one is which. Maybe I'd pick the one with the ever so slightly less pronounced grain, as PC-TEA.
+I've shot some comparisons - or you could say I wasted film on the same images. If you follow [The Void philosophy](/blog/the-void/), it doesn't really matter as long as the film is developed properly and you can show the world what you wanted to say. If you gave me two images developed with HC-110 and PC-TEA, I wouldn't be able to tell which one is which. Maybe I'd pick the one with the ever so slightly less pronounced grain, as PC-TEA.
 
 And it doesn't have a cult status like Pyro would have (which I'd like to try at some point, but it's not the time yet). However with this price and end result that's very similar to its more famous and expensive Kodak developer? It might be the easiest recommendation, especially if you're just starting out.

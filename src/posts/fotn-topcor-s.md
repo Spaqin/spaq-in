@@ -84,7 +84,7 @@ Biotars, Gausses, you look at the diagrams, they're looking very similar, maybe 
 
 In real life, no. With the exception of Tessar. Tessar sucks, despite whatever marketing Zeiss is trying to fool you.
 
-What matters is if the image is sharp enough for your use case, if you like the outcome (see: [The Void](./the-void.md)). Arguing online about the look of the out-of-focus parts of the image should be left to the truly dedicated; real jobs are shot on zoom lenses that are almost infamous for terrible boke.
+What matters is if the image is sharp enough for your use case, if you like the outcome (see: [The Void](/blog/the-void/)). Arguing online about the look of the out-of-focus parts of the image should be left to the truly dedicated; real jobs are shot on zoom lenses that are almost infamous for terrible boke.
 
 <div style="display:flex">
      <div style="flex:1;padding-left;">
