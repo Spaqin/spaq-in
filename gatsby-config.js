@@ -46,8 +46,8 @@ module.exports = {
             icon: "github.png"
           },
           {
-            name: "Instagram",
-            link: "https://instagram.com/spaqout",
+            name: "sorry no Instagram (got banned)",
+            link: "https://example.com",
             icon: "insta.png"
           },
           {
