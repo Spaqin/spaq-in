@@ -1,5 +1,6 @@
 ---
 title: "POV: you become an FPV pilot - my path to flying FPV quads"
+category: "FPV"
 date: "2026-01-15"
 featured: "../images/fpv/title.jpg"
 tags: ["fpv", "gear", "drones", "quadcopters"]

@@ -1,5 +1,6 @@
 ---
 title: "Loose notes from Fuji GS645S repair"
+category: "Tutorials"
 date: "2023-04-22"
 featured: "../images/gs645s/done.jpg"
 tags: ["DIY", "Camera Repair", "Fujifilm", "Medium Format", "Gear"]

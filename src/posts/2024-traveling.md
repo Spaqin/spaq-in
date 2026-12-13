@@ -1,5 +1,6 @@
 ---
 title: "Traveling to Phillippines"
+category: "Travel"
 date: "2024-05-01"
 featured: "../images/2024phillippines/title.jpg"
 tags: ["Travel", "Photography", "Philippines", "Gear", "Drone", "Trip Report"]

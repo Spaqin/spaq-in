@@ -1,5 +1,6 @@
 ---
 title: "Focus on the negative: AstrHori vs TTArtisan light meters"
+category: "Reviews"
 date: "2023-07-15"
 featured: "../images/lightmeters/title.jpg"
 tags: ["Gear", "Review", "Comparison", "Film Photography", "Light Meter"]

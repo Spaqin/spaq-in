@@ -1,5 +1,6 @@
 ---
 title: "A delayed gweilo's perspective: Double Ducks"
+category: "Hong Kong"
 date: "2023-06-22"
 featured: "../images/ducks/closeup.jpg"
 tags: ["Hong Kong", "Art", "Social Commentary", "Events"]

@@ -1,5 +1,6 @@
 ---
 title: "One roll with... Olympus Flex 2.8A"
+category: "Reviews"
 date: "2025-08-27"
 featured: "../images/olyflex/front.jpg"
 tags: ["Camera Review", "Film Photography", "Olympus", "Olympusflex", "TLR", "Medium Format"]

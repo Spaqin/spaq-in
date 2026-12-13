@@ -1,5 +1,6 @@
 ---
 title: "Pergear 60mm f2.8 2:1 macro lens - review"
+category: "Reviews"
 date: "2021-09-03"
 featured: "../images/pergear.jpg"
 tags: ["Lens Review", "Gear", "Pergear", "Macro Photography", "Film Scanning"]

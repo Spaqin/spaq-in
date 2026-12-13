@@ -1,5 +1,6 @@
 ---
 title: "My frustrations with Nikon Zf"
+category: "Reviews"
 date: "2025-02-23"
 featured: "../images/zfrustrations/title.jpg"
 tags: ["Camera Review", "Nikon", "Zf"]

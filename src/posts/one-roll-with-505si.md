@@ -1,5 +1,6 @@
 ---
 title: "One roll with... Minolta 505si"
+category: "Reviews"
 date: "2022-06-05"
 featured: "../images/minolta505/side.jpg"
 tags: ["Camera Review", "Film Photography", "Minolta", "SLR", "Autofocus"]

@@ -1,5 +1,6 @@
 ---
 title: "Focus On The Negative: Light Lens Lab Elcan 50mm f/2 LTM"
+category: "Reviews"
 date: "2023-04-22"
 featured: "../images/elelelcan/finger.jpg"
 tags: ["Lens Review", "Film Photography", "Leica M", "Rangefinder", "Gear"]

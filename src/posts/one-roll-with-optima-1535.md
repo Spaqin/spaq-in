@@ -1,5 +1,6 @@
 ---
 title: "One roll with... Agfa Optima 1535"
+category: "Reviews"
 date: "2024-06-18"
 featured: "../images/agfaoptima1535/front.jpg"
 tags: ["Camera Review", "Film Photography", "Agfa", "Optima 1535", "Rangefinder"]

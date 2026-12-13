@@ -1,5 +1,6 @@
 ---
 title: "One roll with... Bronica EC"
+category: "Reviews"
 date: "2026-01-03"
 featured: "../images/bronicaec/product/front.jpg"
 tags: ["Camera Review", "Film Photography", "Bronica", "EC", "medium format", "Gear"]

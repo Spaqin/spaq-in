@@ -1,5 +1,6 @@
 ---
 title: "Pocket development tank - LumiTank"
+category: "Reviews"
 date: "2025-08-03"
 featured: "../images/lumitank/front.jpg"
 ---

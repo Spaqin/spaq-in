@@ -1,5 +1,6 @@
 ---
 title: "Tropical Depression: Hong Kong Camera Resources"
+category: "Hong Kong"
 date: "2025-12-17"
 featured: "../images/tdcamres/title.jpg"
 tags: ["Hong Kong", "camera", "film", "lab"]

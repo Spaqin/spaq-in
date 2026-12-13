@@ -1,5 +1,6 @@
 ---
 title: "Quo vadis, Fujifilm? One month with Nikon Zf"
+category: "Reviews"
 date: "2024-10-26"
 featured: "../images/fujicucked/big_black_lens.jpg"
 tags: ["Camera Review", "Fujifilm", "Nikon", "Gear", "Comparison", "Zf"]

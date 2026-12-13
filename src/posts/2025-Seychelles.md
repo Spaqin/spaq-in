@@ -1,5 +1,6 @@
 ---
 title: "Travelling to... Seychelles? Oh! Tango Suerte"
+category: "Travel"
 date: "2025-07-11"
 featured: "../images/2025-Seychelles/ladigue/dargent-morning2.jpg"
 tags: ["Travel", "Seychelles", "Photography", "Gear", "Trip Report"]

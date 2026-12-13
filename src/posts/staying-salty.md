@@ -1,5 +1,6 @@
 ---
 title: "Salt with black and white film...?"
+category: "Tutorials"
 date: "2024-02-25"
 featured: "../images/bwsalt/title.jpg"
 tags: ["Film Photography", "Film Development", "DIY", "Experiment"]

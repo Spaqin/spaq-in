@@ -1,5 +1,6 @@
 ---
 title: "One roll with... Canon EOS 30"
+category: "Reviews"
 date: "2022-09-28"
 featured: "../images/eos30/front.jpg"
 tags: ["Camera Review", "Film Photography", "Canon", "SLR", "Autofocus"]

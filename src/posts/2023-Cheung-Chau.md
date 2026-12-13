@@ -1,5 +1,6 @@
 ---
 title: "A delayed gweilo's perspective: Cheung Chau Bun Festival"
+category: "Hong Kong"
 date: "2023-06-05"
 featured: "../images/cheungchau/main.jpg"
 tags: ["Hong Kong", "Travel", "Events", "Social Commentary"]

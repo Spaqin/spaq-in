@@ -1,5 +1,6 @@
 ---
 title: "What I got in 2023"
+category: "Others"
 date: "2024-01-07"
 featured: "../images/2023loot/front.jpg"
 tags: ["Gear", "Review", "Year in Review"]

@@ -1,5 +1,6 @@
 ---
 title: "Lucky C200 review - the REDS are back - cheaper than ever!"
+category: "Reviews"
 date: "2026-04-24"
 featured: "../images/lucky200/product/mino.jpg"
 tags: ["Film", "Review", "Film Photography"]

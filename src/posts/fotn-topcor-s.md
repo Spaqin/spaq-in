@@ -1,5 +1,6 @@
 ---
 title: "Focus On The Negative: Topcor-S 50mm f/2 LTM"
+category: "Reviews"
 date: "2025-11-24"
 featured: "../images/topcor/product/main.jpg"
 tags: ["Lens", "Review", "Film Photography", "Leica M", "Rangefinder", "Topcor-S", "50mm", "Gear"]

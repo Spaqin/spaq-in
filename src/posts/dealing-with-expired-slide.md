@@ -1,5 +1,6 @@
 ---
 title: "Dealing with expired slide"
+category: "Tutorials"
 date: "2021-04-09"
 featured: "../images/expiredslide.jpg"
 tags: ["Guide", "Film Photography", "Slide Film", "Expired Film", "DIY"]

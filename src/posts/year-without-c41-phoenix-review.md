@@ -1,5 +1,6 @@
 ---
 title: "One year without C41... and Harman Phoenix review"
+category: "Reviews"
 date: "2024-07-29"
 featured: "../images/harmanphoenix/main.jpg"
 tags: ["Film Photography", "Review", "Harman Phoenix", "Color Film", "C41"]

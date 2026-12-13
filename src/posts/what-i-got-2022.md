@@ -1,5 +1,6 @@
 ---
 title: "What I got in 2022 - an overview"
+category: "Others"
 date: "2023-01-06"
 featured: "../images/2022loot/canonp.jpg"
 tags: ["Gear", "Review", "Year in Review"]

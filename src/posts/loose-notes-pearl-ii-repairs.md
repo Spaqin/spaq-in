@@ -1,5 +1,6 @@
 ---
 title: "Loose notes from Konica Pearl II repair"
+category: "Tutorials"
 date: "2025-02-24"
 featured: "../images/kpi/pearl.jpg"
 tags: ["DIY", "Camera Repair", "Konica", "Medium Format"]

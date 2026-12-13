@@ -1,5 +1,6 @@
 ---
 title: "On travel photography"
+category: "Tutorials"
 date: "2025-04-27"
 featured: "../images/travelphotography/taipei101.jpg"
 tags: ["Photography", "Travel", "Philosophy", "Gear", "Inspiration"]

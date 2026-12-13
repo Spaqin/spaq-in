@@ -1,5 +1,6 @@
 ---
 title: "How to stop climate change and save the planet"
+category: "Others"
 date: "2025-08-27"
 featured: "../images/saving_planet/mk.jpg"
 ---

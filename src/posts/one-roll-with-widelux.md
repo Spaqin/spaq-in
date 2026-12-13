@@ -1,5 +1,6 @@
 ---
 title: "One roll with... Widelux FVI"
+category: "Reviews"
 date: "2025-07-26"
 featured: "../images/widelux/front.jpg"
 tags: ["Camera Review", "Film Photography", "Widelux", "Panoramic", "Gear"]

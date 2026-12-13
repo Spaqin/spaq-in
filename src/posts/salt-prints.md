@@ -1,5 +1,6 @@
 ---
 title: "Salt Paper Prints"
+category: "Tutorials"
 date: "2021-09-20"
 featured: "../images/saltprints/niceprints.jpg"
 tags: ["Guide", "Alternative Process", "DIY", "Printing"]

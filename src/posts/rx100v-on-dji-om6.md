@@ -1,5 +1,6 @@
 ---
 title: "Can you make a bracket for RX100V for DJI Osmo Mobile 6?"
+category: "Tutorials"
 date: "2024-02-22"
 featured: "../images/rx100vom6/title.jpg"
 tags: ["DIY", "Gear", "Sony RX100V", "DJI Osmo Mobile", "Gimbal", "Videography"]

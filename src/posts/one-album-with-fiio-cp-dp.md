@@ -1,5 +1,6 @@
 ---
 title: "One album with... FiiO DM-13 and CP-13"
+category: "Reviews"
 date: "2025-09-07"
 featured: "../images/cpdp/cpdp.jpg"
 tags: ["music", "fiio", "players", "cd", "cassette"]

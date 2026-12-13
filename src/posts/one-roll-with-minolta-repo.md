@@ -1,5 +1,6 @@
 ---
 title: "One roll with... Minolta Repo"
+category: "Reviews"
 date: "2023-12-09"
 featured: "../images/repo/front.jpg"
 tags: ["Camera Review", "Film Photography", "Minolta", "Half-frame", "DIY Repair"]

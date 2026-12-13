@@ -1,5 +1,6 @@
 ---
 title: "Traveling to Vietnam"
+category: "Travel"
 date: "2025-01-15"
 featured: "../images/2024vietnam/hanoi/streetseller.jpg"
 tags: ["Travel", "Vietnam", "Photography", "Gear", "Trip Report"]

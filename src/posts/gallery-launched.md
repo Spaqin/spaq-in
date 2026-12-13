@@ -1,5 +1,6 @@
 ---
 title: "Gallery launched"
+category: "Others"
 date: "2021-02-14"
 featured: "../images/gallery_code_screenshot.png"
 tags: ["Meta", "Web Development", "Gatsby"]

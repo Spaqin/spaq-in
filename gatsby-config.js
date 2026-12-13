@@ -24,7 +24,12 @@ module.exports = {
       {
         name: "Blog",
         link: "/blog/",
-        subItems: [],
+        subItems: [
+          {
+            name: "Index",
+            link: "/blog_index/"
+          }
+        ],
       },
       {
         name: "About",

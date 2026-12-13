@@ -1,5 +1,6 @@
 ---
 title: "Focus On The Negative: LLL 'Summicron' 8 element collapsible"
+category: "Reviews"
 date: "2024-03-25"
 featured: "../images/colllapsicron/onhexarrf.jpg"
 tags: ["Lens Review", "Film Photography", "Leica M", "Light Lens Lab", "Rangefinder", "Gear"]

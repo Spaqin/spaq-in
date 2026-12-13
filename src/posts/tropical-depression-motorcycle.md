@@ -1,5 +1,6 @@
 ---
 title: "Tropical Depression: Getting a Motorcycle License in Hong Kong"
+category: "Hong Kong"
 date: "2026-06-11"
 featured: "../images/tdmotorcycle/z300chaiwan.jpg"
 tags: ["Hong Kong", "motorcycle", "license", "learner", "probationary", "driving"]

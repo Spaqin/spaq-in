@@ -1,5 +1,6 @@
 ---
 title: "Black and white developer recipes"
+category: "Tutorials"
 date: "2021-04-15"
 featured: "../images/devrecipes.jpg"
 tags: ["Film Photography", "Film Development", "DIY", "Reference"]

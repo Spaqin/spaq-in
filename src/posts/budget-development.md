@@ -1,5 +1,6 @@
 ---
 title: "Developing film on a budget"
+category: "Tutorials"
 date: "2025-02-08"
 featured: "../images/budgetdev/title.jpg"
 tags: ["Guide", "Film Photography", "Film Development", "DIY"]

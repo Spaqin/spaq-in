@@ -1,5 +1,6 @@
 ---
 title: "One roll with... Konica MG/D"
+category: "Reviews"
 date: "2023-12-12"
 featured: "../images/mgd/hikin.jpg"
 tags: ["Camera Review", "Film Photography", "Konica", "MGD", "Point and Shoot"]

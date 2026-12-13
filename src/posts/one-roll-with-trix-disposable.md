@@ -1,5 +1,6 @@
 ---
 title: "One roll with... Kodak Tri-X disposable"
+category: "Reviews"
 date: "2022-09-26"
 featured: "../images/trixdisposable/front.JPG"
 tags: ["Camera Review", "Film Photography", "Kodak", "Disposable Camera", "Street Photography"]

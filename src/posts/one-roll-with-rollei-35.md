@@ -1,5 +1,6 @@
 ---
 title: "One roll with... Rollei 35"
+category: "Reviews"
 date: "2024-09-23"
 featured: "../images/rollei35/front.jpg"
 tags: ["Camera Review", "Film Photography", "Rollei", "Rollei 35", "Compact Camera"]

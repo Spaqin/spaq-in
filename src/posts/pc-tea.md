@@ -1,5 +1,6 @@
 ---
 title: "PC-TEA: Homebrewable, one-shottable, cheap developer"
+category: "Tutorials"
 date: "2026-07-17"
 featured: "../images/pctea/title.png"
 tags: ["developer", "film photography", "photography", "film", "lab", "hc110", "pctea"]

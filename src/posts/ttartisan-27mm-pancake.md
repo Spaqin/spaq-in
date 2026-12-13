@@ -1,5 +1,6 @@
 ---
 title: "TTArtisan 27mm f2.8 Fuji X pancake review"
+category: "Reviews"
 date: "2022-11-05"
 featured: "../images/tta27/onxpro.jpg"
 tags: ["Lens Review", "Fujifilm", "TTArtisan", "27mm", "Gear"]

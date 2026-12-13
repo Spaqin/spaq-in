@@ -1,5 +1,6 @@
 ---
 title: "Another guide to scanning film"
+category: "Tutorials"
 date: "2023-01-06"
 featured: "../images/scanningfilm/setup.jpg"
 tags: ["Guide", "Film Photography", "Film Scanning", "DIY"]

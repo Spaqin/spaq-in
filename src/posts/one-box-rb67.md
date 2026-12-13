@@ -1,5 +1,6 @@
 ---
 title: "One box of Instax square with... Mamiya RB67"
+category: "Reviews"
 date: "2024-09-08"
 featured: "../images/instax/arbee.jpg"
 tags: ["Instant Photography", "Mamiya RB67", "Medium Format", "Gear", "Instax"]

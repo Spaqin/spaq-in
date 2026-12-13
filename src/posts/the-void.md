@@ -1,5 +1,6 @@
 ---
 title: "The Void"
+category: "Others"
 date: "2021-03-11"
 featured: "../images/thevoid.png"
 tags: ["Philosophy", "Photography", "Gear"]

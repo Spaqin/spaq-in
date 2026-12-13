@@ -1,5 +1,6 @@
 ---
 title: "Reverse Engineering of an intercom versus local LLMs"
+category: "Others"
 date: "2026-07-26"
 featured: "../images/ejeasreveng/title.jpg"
 tags: ["reverse engineering", "local llm", "ai", "llm", "ejeas", "x10", "phantom", "cn to en", "motorcycle", "intercom"]

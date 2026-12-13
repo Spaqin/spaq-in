@@ -1,5 +1,6 @@
 ---
 title: "Agat 18(K) English manual"
+category: "Tutorials"
 date: "2024-03-22"
 featured: "../images/agat18k.png"
 tags: ["Reference", "Manual", "Agat 18K"]
