@@ -4,6 +4,10 @@ import { GatsbyImage } from "gatsby-plugin-image";
 import * as headerStyles from "./header.module.scss"
 
 const NavSubItem = ({subItem, data}) => {
+  const icon = data.allFile.edges.find(
+    edge => edge.node.relativePath === `images/icons/${subItem.icon}`
+  )?.node.childImageSharp?.gatsbyImageData;
+
     return (
         <li>
             <table>
@@ -11,15 +15,10 @@ const NavSubItem = ({subItem, data}) => {
             <tr>
                 <td className={headerStyles.imgTd}>
                 <a href={subItem.link} target="_blank" rel="noreferrer" activeclassname={headerStyles.activeMenuItem} >
-                <GatsbyImage
-                    image={data.allFile.edges.filter( edge => {
-                        if(edge.node.childImageSharp)
-                            return edge.node.childImageSharp.gatsbyImageData.images.fallback.src.includes(subItem.icon); 
-                        else
-                            return false}
-                    )[0].node.childImageSharp.gatsbyImageData}
-                    className={headerStyles.icon} 
-                    alt={subItem.icon}/>
+                {icon && <GatsbyImage
+                  image={icon}
+                  className={headerStyles.icon}
+                  alt={subItem.icon} />}
                 </a>
                 </td>
                 <td className={headerStyles.linkTd}>
@@ -56,6 +55,7 @@ const Header = () => {
   allFile(filter: {extension: {eq: "png"}}) {
     edges {
       node {
+        relativePath
         childImageSharp {
           gatsbyImageData(width: 16, layout: CONSTRAINED)
         }
