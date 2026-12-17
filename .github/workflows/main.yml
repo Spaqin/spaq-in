@@ -8,6 +8,7 @@ on:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    environment: spaqinenv
     timeout-minutes: 60 # Plenty of headroom past CF's 20-min limit
     steps:
       - uses: actions/checkout@v4
