@@ -2,7 +2,7 @@ name: Build & Deploy Gatsby to Cloudflare
 
 on:
   push:
-    branches: [main]
+    branches: [master]
   workflow_dispatch: # Lets you trigger manual builds from the GitHub UI too
 
 jobs:
