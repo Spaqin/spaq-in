@@ -28,15 +28,6 @@ jobs:
           restore-keys: |
             gatsby-${{ runner.os }}-
 
-      - name: Install & Build
-        run: |
-          npm ci
-          npm run build
-      - name: Remove files over 25 MiB
-        run: |
-          find -L ./public -type f -size +26214400c -print0 | xargs -0 -r rm -fv
-          echo "Remaining files over 24 MiB:"
-          find -L ./public -type f -size +25165824c -exec ls -lh {} + || true
       - name: Deploy to Cloudflare Workers
         uses: cloudflare/wrangler-action@v4
         with:
