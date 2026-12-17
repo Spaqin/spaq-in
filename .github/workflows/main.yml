@@ -32,7 +32,8 @@ jobs:
         run: |
           npm ci
           npm run build
-
+      - name: Remove files over 25 MiB
+        run: find ./public -type f -size +25M -delete
       - name: Deploy to Cloudflare Workers
         uses: cloudflare/wrangler-action@v4
         with:
