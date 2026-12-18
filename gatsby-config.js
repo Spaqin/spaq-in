@@ -27,7 +27,7 @@ module.exports = {
         subItems: [
           {
             name: "Index",
-            link: "/blog_index/"
+            link: "/blog-index/"
           }
         ],
       },

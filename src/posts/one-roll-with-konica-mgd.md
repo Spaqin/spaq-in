@@ -14,7 +14,7 @@ In general, in the PnS world, for anyone who's a bit more into it, there's a dis
 
 Usually they're bought for people who go on parties and generally have fun, so image quality isn't a priority; the ease of use and quick operation is. So I can already feel it's not for me - and I had a Mju-1 which to me, besides its size, had no redeeming qualities.
 
-Quick Focus on the Negative for Mju-1: It was slow to focus (it would move the lens slowly after pressing the shutter), had a tiny viewfinder and image quality was nothing to write home about.
+Quick Focus On The Negative for Mju-1: It was slow to focus (it would move the lens slowly after pressing the shutter), had a tiny viewfinder and image quality was nothing to write home about.
 
 But that's a famous one. Many companies made point n shoot cameras that often went unnoticed, especially in the 80s.
 
