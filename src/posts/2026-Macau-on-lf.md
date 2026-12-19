@@ -20,6 +20,8 @@ Weather was nice. First stop of course: Senado Square. That's where the old town
 
 I went to the usual spaces: St Paul's ruins, the fort nearby; the St. Dominic's church was closed for renovation though. The dark-skinned guard at the fort was curious about the camera; these aren't common after all. That's where I shot the picture on the top of the article.
 
+![pano](../images/macau-lf/fortpano.jpg)
+
 I went back to the ruins of St. Paul's. Not sure if horizontal or vertical is better.
 
 ![pauls](../images/macau-lf/paulhor.jpg)
